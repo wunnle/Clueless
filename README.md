@@ -17,46 +17,12 @@ This project provides a way to benchmark that.
 
 ---
 
-## 🕹 How It Works
-- The game **starts automatically** — there’s no manual start button.
-- A target name is displayed at the top.
-- Click the matching card to “find” that person.
-- Correct cards **flip** and are locked.
-- When all names are found, a results dialog shows:
-  - **Total time taken**
-  - **Number of misses**
-  - A **copyable score summary**
-
----
-
-## 🎨 Features
-- Based on the **original Clues by Sam UI** — uses the same `common.css` and `mod.css`.
-- Four visual themes:
-  - `theme-default dark`
-  - `theme-acc-1 dark`
-  - `theme-default light`
-  - `theme-acc-1 light`
-- Smooth card flip animations on correct clicks.
-- Experiment-focused stats tracking.
-
----
-
 ## 🚀 How to Run
 1. Clone or download this repository.
 2. Open `index.html` in your browser.
 3. The game will start immediately.
 4. Try to find and click all the names as fast as possible.
 5. Review your stats in the final modal.
-
----
-
-## 📊 Why We Built This
-**Clues by Sam** challenges your logic and deduction skills — but we wanted to isolate one variable:  
-**pure visual search speed**.
-
-This project helps us measure:
-- How long it takes to find and click all names **without solving clues**.
-- How much the logic puzzle adds to total play time in the original game.
 
 ---
 
